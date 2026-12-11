@@ -1,1 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f3f0e9">
+<title>Dream Home | Architecture & Design Studio</title>
+<style>
+:root{--paper:#f3f0e9;--panel:#fbfaf7;--white:#fff;--ink:#303a36;--muted:#777e77;--line:#ddd9cf;--accent:#907957;--green:#657a6c;--soft:#e9e3d8;--shadow:0 12px 32px rgba(44,49,43,.06)}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}button,input,select{font:inherit}button{cursor:pointer}.topbar{height:72px;padding:0 28px;background:var(--panel);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:10}.brand{display:flex;align-items:center;gap:12px}.brandmark{height:39px;width:39px;border:1px solid var(--accent);display:grid;place-items:center;font:20px Georgia;color:var(--accent)}.brandname{font:21px Georgia,serif;letter-spacing:.02em}.brandsub{font-size:9px;letter-spacing:.2em;color:var(--muted);margin-top:3px}.topactions{display:flex;gap:8px;align-items:center}.btn{border:1px solid var(--line);background:transparent;color:var(--ink);padding:9px 13px;font-size:10px;letter-spacing:.08em;text-transform:uppercase}.btn:hover{border-color:var(--accent);color:var(--accent)}.btn.primary{background:var(--ink);color:#fff;border-color:var(--ink)}.btn.primary:hover{background:var(--accent);border-color:var(--accent)}.layout{max-width:1600px;margin:auto;padding:22px;display:grid;grid-template-columns:270px minmax(380px,1fr) 285px;gap:17px;align-items:start}.panel{background:var(--panel);border:1px solid var(--line);box-shadow:var(--shadow)}.pad{padding:19px}.eyebrow{font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);font-weight:700}.serif{font-family:Georgia,"Times New Roman",serif}h1{font:normal 28px Georgia,serif;margin:7px 0 5px}h2{font:normal 18px Georgia,serif;margin:0 0 15px}h3{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 11px}.muted{color:var(--muted)}.intro{font-size:11px;line-height:1.65;color:var(--muted);margin:0}.section{padding:17px 0;border-top:1px solid var(--line)}.section:first-of-type{border-top:0;padding-top:0}.fieldgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.field{display:block;margin-bottom:10px}.field span{display:block;font-size:10px;color:var(--muted);margin-bottom:5px}.field input,.field select{width:100%;border:1px solid var(--line);background:#fff;color:var(--ink);padding:10px 9px;border-radius:2px;font-size:12px;outline:none}.field input:focus,.field select:focus{border-color:var(--accent)}.checkline{display:flex;align-items:center;gap:8px;font-size:11px;color:var(--muted);padding:7px 0}.checkline input{accent-color:var(--green)}.swatches{display:flex;gap:8px}.swatch{height:30px;width:30px;border:2px solid #fff;outline:1px solid var(--line);border-radius:50%;padding:0}.swatch.active{outline:2px solid var(--accent)}.stagehead{padding:18px 20px 13px;display:flex;justify-content:space-between;align-items:flex-start;gap:12px}.stagehead h1{font-size:25px}.stage-tabs{display:flex;gap:4px;background:#eeebe4;padding:4px}.tab{border:0;background:transparent;color:var(--muted);padding:8px 11px;font-size:10px;letter-spacing:.05em}.tab.active{background:var(--panel);color:var(--ink);box-shadow:0 1px 4px #0000000c}.drawing{margin:0 15px 15px;background:#eae7df;border:1px solid var(--line);min-height:480px;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center}.drawing svg{width:100%;height:100%;min-height:480px;display:block}.drawing-note{position:absolute;left:14px;bottom:12px;background:#fbfaf7eF;border:1px solid var(--line);padding:8px 10px;font-size:9px;letter-spacing:.08em;color:var(--muted)}.north{position:absolute;right:17px;top:15px;font:11px Georgia;color:var(--ink);text-align:center}.north b{display:block;font-size:17px;font-weight:400}.stagefoot{padding:0 19px 17px;display:flex;justify-content:space-between;gap:10px;align-items:center;font-size:10px;color:var(--muted)}.summary-card{padding:17px;background:#eeebe4;border:1px solid var(--line);margin-bottom:17px}.cost-label{font-size:9px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}.cost{font:29px Georgia,serif;margin:6px 0}.small{font-size:10px;color:var(--muted);line-height:1.55}.metric{display:flex;justify-content:space-between;gap:8px;padding:8px 0;border-bottom:1px solid var(--line);font-size:11px}.metric:last-child{border:0}.metric strong{font-weight:600}.roomrow{display:flex;justify-content:space-between;gap:8px;padding:7px 0;border-bottom:1px solid #e9e5dc;font-size:10px}.roomrow span:last-child{color:var(--muted);text-align:right}.notice{font-size:9px;color:var(--muted);line-height:1.55;margin-top:12px;padding-top:10px;border-top:1px solid var(--line)}.footer{max-width:1600px;margin:0 auto;padding:0 24px 24px;color:var(--muted);font-size:9px;letter-spacing:.08em;display:flex;justify-content:space-between}.modalback{position:fixed;inset:0;background:#20282388;display:none;align-items:center;justify-content:center;padding:18px;z-index:20}.modalback.open{display:flex}.modal{background:var(--panel);width:min(440px,100%);padding:22px;border:1px solid var(--line);box-shadow:var(--shadow)}.modalhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:15px}.modalhead h2{margin:0}.project{display:flex;justify-content:space-between;align-items:center;padding:11px 0;border-bottom:1px solid var(--line);font-size:11px}.project button{font-size:9px}.hidden{display:none!important}
+@media(max-width:1100px){.layout{grid-template-columns:245px minmax(340px,1fr)}.rightcol{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:15px}.rightcol .summary-card{margin:0}.rightcol .panel{box-shadow:none}}@media(max-width:720px){.topbar{height:auto;min-height:64px;padding:10px 14px}.brandname{font-size:18px}.brandsub{font-size:8px}.topactions .btn{padding:8px;font-size:9px}.topactions .hide-mobile{display:none}.layout{display:flex;flex-direction:column;padding:12px;gap:12px}.leftcol,.centercol,.rightcol{width:100%}.centercol{order:1}.leftcol{order:2}.rightcol{order:3;display:block}.rightcol .summary-card{margin-bottom:12px}.stagehead{padding:15px 13px 10px;display:block}.stagehead h1{font-size:23px}.stage-tabs{margin-top:12px;width:max-content;max-width:100%}.tab{padding:8px;font-size:9px}.drawing{margin:0 8px 10px;min-height:370px}.drawing svg{min-height:370px}.stagefoot{padding:0 12px 13px}.pad{padding:16px}.footer{padding:0 14px 18px;display:block;line-height:1.8}}
+@media print{body{background:white}.topbar,.leftcol,.rightcol,.stage-tabs,.stagefoot .btn,.footer{display:none!important}.layout{display:block;padding:0}.centercol{border:0;box-shadow:none}.drawing{margin:0;border:0;min-height:650px}.drawing svg{min-height:650px}.stagehead{padding:10px 20px}}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><div class="brandmark">DH</div><div><div class="brandname">Dream Home</div><div class="brandsub">Architecture &amp; Design Studio</div></div></div>
+  <div class="topactions"><button class="btn hide-mobile" id="projectsBtn">Projects <span id="savedCount">0</span></button><button class="btn" id="printBtn">Print / PDF</button><button class="btn primary" id="saveBtn">Save concept</button></div>
+</header>
+<main class="layout">
+  <aside class="panel leftcol">
+    <div class="pad">
+      <div class="eyebrow">01 / Project brief</div><h2 style="margin-top:7px">Shape your home</h2>
+      <p class="intro">Set the site dimensions and design brief. The drawing and preliminary estimate update as you work.</p>
+      <div class="section" style="margin-top:16px">
+        <h3>Site dimensions</h3>
+        <div class="fieldgrid">
+          <label class="field"><span>Plot width · ft</span><input id="width" type="number" min="18" max="100" value="30"></label>
+          <label class="field"><span>Plot depth · ft</span><input id="depth" type="number" min="20" max="120" value="40"></label>
+        </div>
+        <div class="fieldgrid">
+          <label class="field"><span>Road / facing</span><select id="facing"><option>East</option><option>North</option><option>West</option><option>South</option></select></label>
+          <label class="field"><span>Room brief</span><select id="bhk"><option value="2">2 bedroom</option><option value="3" selected>3 bedroom</option><option value="4">4 bedroom</option></select></label>
+        </div>
+        <label class="field"><span>Building configuration</span><select id="floors"><option value="1">Ground floor</option><option value="2" selected>Ground + 1</option><option value="3">Ground + 2</option></select></label>
+        <label class="checkline"><input type="checkbox" id="porch" checked> Include a covered car porch</label>
+      </div>
+      <div class="section">
+        <h3>Exterior material palette</h3>
+        <div class="swatches">
+          <button class="swatch active" data-palette="warm" title="Warm limestone" style="background:#d9cbb5"></button>
+          <button class="swatch" data-palette="white" title="Ivory and charcoal" style="background:#f5f2e9"></button>
+          <button class="swatch" data-palette="earth" title="Earth and terracotta" style="background:#b7795b"></button>
+          <button class="swatch" data-palette="olive" title="Sage and stone" style="background:#899080"></button>
+        </div>
+        <label class="field" style="margin-top:13px"><span>Construction finish</span><select id="quality"><option value="1450">Essential · ₹1,450 / sq.ft</option><option value="1750" selected>Comfort · ₹1,750 / sq.ft</option><option value="2250">Premium · ₹2,250 / sq.ft</option></select></label>
+      </div>
+      <div class="section">
+        <h3>Working assumptions</h3>
+        <p class="small">The concept uses a simple planning grid and indicative room zoning. Local setbacks, structure, ventilation, services and municipal rules must be checked by your architect/engineer.</p>
+      </div>
+    </div>
+  </aside>
 
+  <section class="panel centercol">
+    <div class="stagehead">
+      <div><div class="eyebrow">02 / Design workspace</div><h1 id="viewTitle">Ground floor · spatial plan</h1><p class="intro" id="viewSub">A schematic arrangement for discussion and design development.</p></div>
+      <div class="stage-tabs"><button class="tab active" data-view="plan">Floor plan</button><button class="tab" data-view="elevation">Elevation</button><button class="tab" data-view="site">Site study</button></div>
+    </div>
+    <div class="drawing" id="drawing"><div class="north"><b>↑</b>NORTH</div></div>
+    <div class="stagefoot"><span id="drawingCaption">SCHEMATIC STUDY · NOT FOR CONSTRUCTION</span><button class="btn" id="downloadSvg">Export drawing</button></div>
+  </section>
+
+  <aside class="rightcol">
+    <div class="panel pad">
+      <div class="eyebrow">03 / Feasibility</div><h2 style="margin-top:7px">Preliminary estimate</h2>
+      <div class="summary-card"><div class="cost-label">Indicative construction budget</div><div class="cost" id="totalCost">₹ 42,00,000</div><div class="small" id="builtArea">Approx. built-up area · 2,400 sq.ft</div></div>
+      <h3>Area schedule</h3>
+      <div class="metric"><span>Plot area</span><strong id="plotArea">1,200 sq.ft</strong></div>
+      <div class="metric"><span>Ground coverage</span><strong id="coverage">960 sq.ft</strong></div>
+      <div class="metric"><span>Total built-up</span><strong id="builtMetric">1,920 sq.ft</strong></div>
+      <div class="metric"><span>Rate adopted</span><strong id="rateMetric">₹1,750 / sq.ft</strong></div>
+      <div class="notice">Budget is an early-stage planning allowance, not a contractor quotation. It excludes land, approvals, consultant fees, taxes and site-specific conditions unless included separately.</div>
+    </div>
+    <div class="panel pad" style="margin-top:14px">
+      <div class="eyebrow">04 / Room schedule</div><h2 style="margin-top:7px">Spatial allocation</h2>
+      <div id="roomSchedule"></div>
+      <div class="notice">Room locations are indicative and should be refined against access, daylight, cross-ventilation, structural grid and client lifestyle.</div>
+    </div>
+  </aside>
+</main>
+<footer class="footer"><span>DREAM HOME · ARCHITECTURE &amp; DESIGN STUDIO</span><span>CONCEPT PLANNING SERIES · 2026</span></footer>
+
+<div class="modalback" id="projectsModal"><div class="modal"><div class="modalhead"><h2>Saved concepts</h2><button class="btn" id="closeProjects">Close</button></div><div id="projectsList"></div></div></div>
+<script>
+(()=>{
+const $=id=>document.getElementById(id);
+let view='plan',palette='warm',rooms=[],lastSvg='';
+const palettes={warm:{wall:'#d9cbb5',dark:'#665d50',wood:'#a77d55',glass:'#b9c9c6'},white:{wall:'#f0eee7',dark:'#444b49',wood:'#967b5d',glass:'#b7c9c9'},earth:{wall:'#d7b49b',dark:'#57463d',wood:'#a85f43',glass:'#b8c7c5'},olive:{wall:'#c9cabb',dark:'#4b554d',wood:'#927b5e',glass:'#b9c8bd'}};
+const money=n=>'₹ '+Math.round(n).toLocaleString('en-IN');
+function dims(){let w=Math.max(18,Math.min(100,Number($('width').value)||30)),d=Math.max(20,Math.min(120,Number($('depth').value)||40));return{w,d,bhk:Number($('bhk').value),floors:Number($('floors').value),porch:$('porch').checked,face:$('facing').value,rate:Number($('quality').value)}}
+function makeRooms(p){
+ const {w,d,bhk,porch}=p,front=porch?Math.max(6,Math.round(d*.2)):0,usable=d-front,back=Math.round(usable*.38),mid=usable-back;
+ let arr=[];
+ arr.push({name:'Master bedroom',zone:'South-west',x:0,y:0,w:w*.48,h:back,type:'bed'});
+ arr.push({name:'Bath / dress',zone:'West',x:w*.48,y:0,w:w*.18,h:back,type:'bath'});
+ arr.push({name:'Bedroom 2',zone:'North-west',x:w*.66,y:0,w:w*.34,h:back,type:'bed'});
+ let kitchen=w*.30,bed3=bhk>=3?w*.30:0;
+ arr.push({name:'Kitchen',zone:'South-east study',x:0,y:back,w:kitchen,h:mid,type:'kitchen'});
+ arr.push({name:'Living / dining',zone:'Central',x:kitchen,y:back,w:w-kitchen-bed3,h:mid,type:'living'});
+ if(bhk>=3)arr.push({name:bhk===4?'Bedroom 3 / 4':'Bedroom 3',zone:'North-east study',x:w-bed3,y:back,w:bed3,h:mid,type:'bed'});
+ if(porch)arr.push({name:'Car porch',zone:'Front',x:0,y:usable,w:w*.58,h:front,type:'porch'});
+ if(porch)arr.push({name:'Entry court',zone:'Front garden',x:w*.58,y:usable,w:w*.42,h:front,type:'garden'});
+ return arr;
+}
+function svgPlan(p){
+ const {w,d,face}=p;rooms=makeRooms(p);const W=700,H=620,pad=90,scale=Math.min(490/w,450/d),pw=w*scale,ph=d*scale,ox=(W-pw)/2,oy=(H-ph)/2;
+ const col={bed:'#dce3df',bath:'#d8e4e6',kitchen:'#eee0c7',living:'#e5dfeb',porch:'#d8d5cd',garden:'#dce5d8'};
+ let s=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="Schematic residential floor plan"><defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#d8d5cc" stroke-width=".6"/></pattern></defs><rect width="100%" height="100%" fill="#eae7df"/><rect width="100%" height="100%" fill="url(#grid)"/>`;
+ s+=`<text x="${W/2}" y="38" text-anchor="middle" font-family="Arial" font-size="11" letter-spacing="3" fill="#7b7d75">GROUND FLOOR · SPATIAL STUDY</text>`;
+ rooms.forEach(r=>{let x=ox+r.x*scale,y=oy+r.y*scale,rw=r.w*scale,rh=r.h*scale;s+=`<rect x="${x}" y="${y}" width="${rw}" height="${rh}" fill="${col[r.type]}" stroke="#4c5550" stroke-width="2.6"/>`;let fs=rw<90?9:11;s+=`<text x="${x+rw/2}" y="${y+rh/2-3}" text-anchor="middle" font-family="Arial" font-size="${fs}" font-weight="600" fill="#39423d">${r.name}</text><text x="${x+rw/2}" y="${y+rh/2+12}" text-anchor="middle" font-family="Arial" font-size="9" fill="#777e77">${Math.round(r.w)}' × ${Math.round(r.h)}'</text>`;});
+ // Door markers and window ticks: schematic symbols, not construction detailing.
+ s+=`<path d="M${ox+pw*.48} ${oy+ph*.38} l18 0 M${ox+pw*.48} ${oy+ph*.38} a18 18 0 0 1 18 18" fill="none" stroke="#a47f52" stroke-width="2"/>`;
+ s+=`<path d="M${ox+pw*.15} ${oy-5} h55 M${ox+pw*.70} ${oy-5} h55 M${ox-5} ${oy+ph*.22} v42" stroke="#7d9a98" stroke-width="5"/>`;
+ s+=`<rect x="${ox-8}" y="${oy-8}" width="${pw+16}" height="${ph+16}" fill="none" stroke="#967d5e" stroke-width="1.4"/>`;
+ s+=`<text x="${ox+pw/2}" y="${oy+ph+37}" text-anchor="middle" font-family="Arial" font-size="10" fill="#555e57">ROAD / ${face.toUpperCase()} APPROACH</text>`;
+ s+=`<path d="M${ox} ${oy-28} v-12 M${ox-5} ${oy-23} h10" stroke="#967d5e" stroke-width="1.5"/><text x="${ox+pw/2}" y="${oy-52}" text-anchor="middle" font-family="Arial" font-size="10" fill="#555e57">${w} ft</text>`;
+ s+=`<text x="${ox+pw+26}" y="${oy+ph/2}" transform="rotate(90 ${ox+pw+26} ${oy+ph/2})" text-anchor="middle" font-family="Arial" font-size="10" fill="#555e57">${d} ft</text>`;
+ s+=`<text x="28" y="${H-25}" font-family="Arial" font-size="9" letter-spacing="1.5" fill="#777e77">NTS · SCHEMATIC ONLY</text></svg>`;return s;
+}
+function svgElevation(p){
+ const c=palettes[palette],W=700,H=620,levels=p.floors,base=465,flh=112,frontW=440,left=130;
+ let s=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}"><defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#e7e6df"/><stop offset="1" stop-color="#f3f0e9"/></linearGradient></defs><rect width="700" height="620" fill="url(#sky)"/><circle cx="565" cy="105" r="36" fill="#e4d8bd"/><path d="M0 468H700V620H0Z" fill="#d8d7ce"/><path d="M60 470H640" stroke="#9b9d91" stroke-width="2"/>`;
+ for(let i=0;i<levels;i++){let y=base-(i+1)*flh;s+=`<rect x="${left}" y="${y}" width="${frontW}" height="${flh}" fill="${c.wall}" stroke="${c.dark}" stroke-width="2"/>`;s+=`<rect x="${left+24}" y="${y+25}" width="116" height="62" fill="${c.glass}" stroke="${c.dark}" stroke-width="5"/>`;s+=`<path d="M${left+24} ${y+56}h116 M${left+82} ${y+25}v62" stroke="#71827e" stroke-width="2"/>`;s+=`<rect x="${left+185}" y="${y+19}" width="102" height="68" fill="${c.dark}"/><rect x="${left+199}" y="${y+30}" width="74" height="57" fill="${c.glass}"/>`;s+=`<rect x="${left+320}" y="${y+25}" width="94" height="62" fill="${c.glass}" stroke="${c.dark}" stroke-width="5"/>`;s+=`<path d="M${left+320} ${y+56}h94" stroke="#71827e" stroke-width="2"/>`;if(i>0){s+=`<rect x="${left+12}" y="${y+flh-10}" width="${frontW-24}" height="9" fill="${c.dark}"/>`;s+=`<path d="M${left+12} ${y+flh-18}H${left+frontW-12}" stroke="${c.dark}" stroke-width="2"/>`;}}
+ s+=`<rect x="${left+170}" y="${base-83}" width="100" height="83" fill="${c.dark}"/><rect x="${left+186}" y="${base-68}" width="68" height="68" fill="${c.wood}"/><path d="M${left+220} ${base-68}v68" stroke="#e6d9c6" stroke-width="2"/>`;
+ s+=`<path d="M${left-18} ${base-levels*flh-8}L${left+frontW/2} ${base-levels*flh-48}L${left+frontW+18} ${base-levels*flh-8}" fill="${c.dark}" stroke="${c.dark}" stroke-width="2"/>`;
+ s+=`<rect x="${left-18}" y="${base}" width="${frontW+36}" height="9" fill="${c.dark}"/><path d="M0 478H700" stroke="#6f786f" stroke-width="2"/>`;
+ s+=`<g fill="#758575"><circle cx="95" cy="452" r="22"/><rect x="91" y="452" width="8" height="27" fill="#8b755b"/><circle cx="590" cy="448" r="27"/><rect x="586" y="448" width="8" height="31" fill="#8b755b"/></g>`;
+ s+=`<text x="350" y="555" text-anchor="middle" font-family="Georgia" font-size="18" fill="#39423d">Residential façade concept</text><text x="350" y="576" text-anchor="middle" font-family="Arial" font-size="10" letter-spacing="2" fill="#7b7d75">${levels} STOREY · ${p.face.toUpperCase()} APPROACH</text></svg>`;return s;
+}
+function svgSite(p){
+ const W=700,H=620,x=150,y=105,w=400,h=400,c=palettes[palette];let s=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 620"><rect width="700" height="620" fill="#eae7df"/><rect x="80" y="70" width="540" height="475" fill="#e3e0d7" stroke="#8e9289" stroke-width="1.5" stroke-dasharray="6 5"/><rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${c.wall}" stroke="#59625b" stroke-width="3"/><rect x="${x+22}" y="${y+22}" width="${w-44}" height="${h-44}" fill="#e9e4d9" stroke="#a39b8d" stroke-width="1"/>`;
+ s+=`<rect x="${x+20}" y="${y+h-95}" width="190" height="73" fill="#d4d0c5" stroke="#777e77"/><text x="${x+115}" y="${y+h-55}" text-anchor="middle" font-size="12" fill="#49534c">PARKING / ENTRY</text><rect x="${x+245}" y="${y+h-88}" width="125" height="66" fill="#dce5d8" stroke="#8a9a89"/><text x="${x+307}" y="${y+h-50}" text-anchor="middle" font-size="11" fill="#526353">GARDEN</text>`;
+ s+=`<path d="M80 560H620" stroke="#858a81" stroke-width="28"/><path d="M80 560H620" stroke="#f5f2ea" stroke-width="1" stroke-dasharray="12 10"/><text x="350" y="596" text-anchor="middle" font-size="11" letter-spacing="2" fill="#687169">ROAD · ${p.face.toUpperCase()} SIDE</text><text x="350" y="40" text-anchor="middle" font-size="11" letter-spacing="2" fill="#777e77">SITE ORGANISATION STUDY</text><text x="350" y="530" text-anchor="middle" font-size="10" fill="#657064">Indicative landscape and access zones</text></svg>`;return s;
+}
+function render(){
+ const p=dims();let plot=p.w*p.d,coverage=plot*.8,built=coverage*p.floors,cost=built*p.rate;
+ $('plotArea').textContent=Math.round(plot).toLocaleString('en-IN')+' sq.ft';$('coverage').textContent=Math.round(coverage).toLocaleString('en-IN')+' sq.ft';$('builtMetric').textContent=Math.round(built).toLocaleString('en-IN')+' sq.ft';$('builtArea').textContent='Approx. built-up area · '+Math.round(built).toLocaleString('en-IN')+' sq.ft';$('rateMetric').textContent=money(p.rate)+' / sq.ft';$('totalCost').textContent=money(cost);
+ $('roomSchedule').innerHTML=makeRooms(p).map(r=>`<div class="roomrow"><span>${r.name}</span><span>${r.zone}</span></div>`).join('');
+ const titles={plan:['Ground floor · spatial plan','A schematic arrangement for discussion and design development.','SCHEMATIC STUDY · NOT FOR CONSTRUCTION'],elevation:['Exterior · façade concept','A simple massing study to explore proportion, material and character.','ILLUSTRATIVE ELEVATION · DESIGN DEVELOPMENT'],site:['Site · access & landscape','An indicative diagram of approach, parking and outdoor space.','SITE ORGANISATION STUDY · VERIFY SETBACKS LOCALLY']};
+ const svg=view==='plan'?svgPlan(p):view==='elevation'?svgElevation(p):svgSite(p);lastSvg=svg;$('drawing').innerHTML='<div class="north"><b>↑</b>NORTH</div>'+svg;$('viewTitle').textContent=titles[view][0];$('viewSub').textContent=titles[view][1];$('drawingCaption').textContent=titles[view][2];
+}
+function setView(v){view=v;document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('active',b.dataset.view===v));render()}
+document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>setView(b.dataset.view)));
+['width','depth','facing','bhk','floors','porch','quality'].forEach(id=>$(id).addEventListener('input',render));
+document.querySelectorAll('.swatch').forEach(b=>b.addEventListener('click',()=>{palette=b.dataset.palette;document.querySelectorAll('.swatch').forEach(x=>x.classList.toggle('active',x===b));render()}));
+$('printBtn').onclick=()=>window.print();
+$('downloadSvg').onclick=()=>{const blob=new Blob([lastSvg],{type:'image/svg+xml'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='dream-home-concept.svg';a.click();URL.revokeObjectURL(url)};
+function getProjects(){try{return JSON.parse(localStorage.getItem('dreamhome_projects')||'[]')}catch(e){return []}}
+function updateCount(){$('savedCount').textContent=getProjects().length}
+$('saveBtn').onclick=()=>{let p=dims(),items=getProjects();items.unshift({id:Date.now(),name:`${p.w} × ${p.d} ft · ${p.bhk} bedroom`,date:new Date().toLocaleDateString('en-IN'),settings:p,palette});localStorage.setItem('dreamhome_projects',JSON.stringify(items.slice(0,30)));updateCount();$('saveBtn').textContent='Saved ✓';setTimeout(()=>$('saveBtn').textContent='Save concept',1400)};
+function showProjects(){let items=getProjects();$('projectsList').innerHTML=items.length?items.map(x=>`<div class="project"><span><strong>${x.name}</strong><br><span class="muted">${x.date}</span></span><button class="btn" data-load="${x.id}">Open</button></div>`).join(''):'<p class="small">No saved concepts yet. Use “Save concept” to keep a local copy in this browser.</p>';$('projectsModal').classList.add('open');$('projectsList').querySelectorAll('[data-load]').forEach(b=>b.onclick=()=>{let x=getProjects().find(z=>z.id==b.dataset.load);if(!x)return;$('width').value=x.settings.w;$('depth').value=x.settings.d;$('facing').value=x.settings.face;$('bhk').value=x.settings.bhk;$('floors').value=x.settings.floors;$('porch').checked=x.settings.porch;$('quality').value=x.settings.rate;palette=x.palette;document.querySelectorAll('.swatch').forEach(z=>z.classList.toggle('active',z.dataset.palette===palette));$('projectsModal').classList.remove('open');render()})}
+$('projectsBtn').onclick=showProjects;$('closeProjects').onclick=()=>$('projectsModal').classList.remove('open');$('projectsModal').addEventListener('click',e=>{if(e.target===$('projectsModal'))$('projectsModal').classList.remove('open')});
+updateCount();render();
+})();
+</script>
+</body>
+</html>
